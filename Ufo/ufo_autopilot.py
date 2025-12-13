@@ -1,5 +1,6 @@
 ﻿import time
 import math
+from ufo_protocol import add_to_protocol
 
 dx = 0
 dy = 0
@@ -138,6 +139,7 @@ def cruise(sim, p: tuple) -> None:
     fro_y = sim.get_y()
     # Frox und Froy müssen in ein tupel gespeichert werden.
     p2 = (fro_x, fro_y)
+    add_to_protocol(p2)
 
     # Continue toward the destination. The distance to be flown is dist.
     sim.set_d(int(angle(p2, p)))

@@ -2,7 +2,8 @@ from ufosim3_2_9q import UfoSim
 from ufo_autopilot import flight_distance_mult
 from ufo_autopilot import fly_to
 from ufo_routing import fac
-from ufo_autopilot import find_shortest_route
+from ufo_routing import find_shortest_route
+from ufo_protocol import plot_protocol
 
 # Input deactivated for Praktikum 3
 #x = input("Enter destination x (m): ")
@@ -42,3 +43,6 @@ print("Actual flown distance: ", flowndistance, " m")
 
 # Terminate the simulation.
 sim.terminate()
+
+#Plots
+plot_protocol()

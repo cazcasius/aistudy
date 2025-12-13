@@ -35,7 +35,7 @@ def fac(m: int = 1, n: int = 1) -> int:
 # Shortest Route Functions
 def find_shortest_route(destinations: list) -> list:
     shortest_route = []
-    shortest_length = float('inf') #Zuvor habe ich diese mit 0 zugewiesen und deshalb nie eine Liste zurückbekommen da keine kleiner als 0 sein kann. float('inf') behebt dieses Problem.
+    shortest_length = float('inf') #Zuvor habe ich diese mit 0 zugewiesen und deshalb nie eine Liste zurückbekommen da keine kleiner als 0 sein kann. float('inf') behebt dieses Problem das das höchste Float festgelegt wird.
 
     routes = list(itertools.permutations(destinations))
 
